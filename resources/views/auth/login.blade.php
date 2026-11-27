@@ -134,7 +134,8 @@ function handleSubmit(btn, e) {
     btn.appendChild(r);
     setTimeout(() => r.remove(), 700);
     btn.querySelector('.ks-btn-text').innerHTML = '<span class="ks-spinner"></span>';
-    btn.disabled = true;
+    // Delay disable agar form sempat submit
+    setTimeout(() => { btn.disabled = true; }, 50);
 }
 </script>
 @endsection

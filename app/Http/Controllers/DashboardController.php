@@ -9,6 +9,16 @@ class DashboardController extends Controller
 {
     public function index()
     {
-        return view('dashboard', ['user' => Auth::user()]);
+        return view('dashboard.home', ['user' => Auth::user()]);
+    }
+
+    public function chat()
+    {
+        return view('dashboard.chat', ['user' => Auth::user()]);
+    }
+
+    public function profil()
+    {
+        return view('dashboard.profil', ['user' => Auth::user()]);
     }
 }
